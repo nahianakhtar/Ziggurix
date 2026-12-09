@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use Ziggurix in research, benchmarks, or production software, please cite it as below."
+type: software
+title: "Ziggurix: Cryptographic MCP Orchestration Server and Quantum Analytics Verifier"
+version: 1.0.0
+date-released: "2026-12-08"
+license: Apache-2.0
+url: "https://subvenyx.com/notes/Ziggurix.html"
+repository-code: "https://github.com/nahianakhtar/Ziggurix"
+authors:
+  - family-names: "Akhtar"
+    given-names: "Nahian"
+    affiliation: "Subvenyx Systems International"
+    email: "ceo@subvenyx.com"

@@ -1,0 +1,23 @@
+{
+  "name": "ziggurix",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Cryptographic MCP Orchestration Server and Quantum Analytics Verifier",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nahianakhtar/Ziggurix.git"
+  },
+  "scripts": {
+    "test": "node --test tests/subvenyx_mcp.test.mjs",
+    "opsec": "node scripts/opsec_gate.mjs",
+    "cli": "node bin/subvenyx-mcp.mjs verify",
+    "experiments": "node scripts/run_experiments.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "ziggurix": "./bin/subvenyx-mcp.mjs"
+  }
+}

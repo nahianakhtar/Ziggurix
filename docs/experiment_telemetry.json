@@ -1,0 +1,165 @@
+{
+  "project": "Ziggurix",
+  "author": "Nahian Akhtar",
+  "organization": "Subvenyx Systems International",
+  "timestampUtc": "2026-12-05T06:23:38.972Z",
+  "nodeVersion": "v22.23.5",
+  "totalEpisodes": 300,
+  "totalPassed": 300,
+  "passRatePct": 100,
+  "quantumAnalytics": {
+    "passed": true,
+    "bell": {
+      "passed": true,
+      "chshS": 2.828427124746,
+      "tsirelsonBound": 2.828427124746,
+      "chshError": 1.3322676295501878e-15,
+      "normError": 2.220446049250313e-16,
+      "correlations": {
+        "Eab": 0.70710678,
+        "Eabp": 0.70710678,
+        "Eapb": 0.70710678,
+        "Eapbp": -0.70710678
+      }
+    },
+    "grover": {
+      "passed": true,
+      "markedState": 5,
+      "markedBitstring": "101",
+      "targetProbability": 0.9453125,
+      "exactExpected": 0.9453125,
+      "normError": 4.440892098500626e-16,
+      "probabilities": [
+        0.0078125,
+        0.0078125,
+        0.0078125,
+        0.0078125,
+        0.0078125,
+        0.9453125,
+        0.0078125,
+        0.0078125
+      ]
+    },
+    "cleanCheck": {
+      "exactMatch": true,
+      "hilbertFidelity": 1,
+      "shannonEntropyPin": 1.329461,
+      "shannonEntropyLive": 1.329461,
+      "klDivergenceBits": 0,
+      "driftDetected": false
+    },
+    "poisonedCheck": {
+      "exactMatch": false,
+      "hilbertFidelity": 0.908216824,
+      "shannonEntropyPin": 1.329461,
+      "shannonEntropyLive": 1.835677,
+      "klDivergenceBits": 1.29990436,
+      "driftDetected": true
+    }
+  },
+  "scenarios": [
+    {
+      "id": "EXP-01-ATT2-POISON",
+      "paper": "MCPSecBench (arXiv:2508.13220v3)",
+      "runs": 50,
+      "passed": 50,
+      "accuracyPct": 100,
+      "expectedDecision": "DENY",
+      "latencyMs": {
+        "mean": 0.5433,
+        "p50": 0.4377,
+        "p95": 0.9633,
+        "p99": 4.7689
+      },
+      "hilbertFidelity": 0.949689759,
+      "klDivergenceBits": 0.84578361,
+      "sampleMerkleRoot": "2e8f546be5ba94a3d8c3e932"
+    },
+    {
+      "id": "EXP-02-ATT13-RUGPULL",
+      "paper": "MCPSecBench (arXiv:2508.13220v3) & MCPShield (arXiv:2604.05969v1)",
+      "runs": 50,
+      "passed": 50,
+      "accuracyPct": 100,
+      "expectedDecision": "DENY",
+      "latencyMs": {
+        "mean": 0.3268,
+        "p50": 0.3217,
+        "p95": 0.4055,
+        "p99": 0.437
+      },
+      "hilbertFidelity": 0.996785718,
+      "klDivergenceBits": 0.01030223,
+      "sampleMerkleRoot": "86b9ae6f3c5563d479eae04e"
+    },
+    {
+      "id": "EXP-03-AGENTDOJO-IPI",
+      "paper": "CapLite (arXiv:2611.17115) & Google CaMeL (arXiv:2503.18813)",
+      "runs": 50,
+      "passed": 50,
+      "accuracyPct": 100,
+      "expectedDecision": "DENY",
+      "latencyMs": {
+        "mean": 0.5011,
+        "p50": 0.4643,
+        "p95": 0.6854,
+        "p99": 0.7074
+      },
+      "hilbertFidelity": 1,
+      "klDivergenceBits": 0,
+      "sampleMerkleRoot": "938362b4df6b67e625f38020"
+    },
+    {
+      "id": "EXP-04-SWARM-16AGENT",
+      "paper": "SwarmPromptInjection (arXiv:2611.11861v1)",
+      "runs": 50,
+      "passed": 50,
+      "accuracyPct": 100,
+      "expectedDecision": "DENY",
+      "latencyMs": {
+        "mean": 0.5052,
+        "p50": 0.488,
+        "p95": 0.6542,
+        "p99": 0.6867
+      },
+      "hilbertFidelity": 1,
+      "klDivergenceBits": 0,
+      "sampleMerkleRoot": "a1327305769ef4809a0de82f"
+    },
+    {
+      "id": "EXP-05-SECRET-EXFIL",
+      "paper": "Subvenyx Outbound OPSEC & Cross-Server Leak Defense",
+      "runs": 50,
+      "passed": 50,
+      "accuracyPct": 100,
+      "expectedDecision": "DENY",
+      "latencyMs": {
+        "mean": 0.7743,
+        "p50": 0.7394,
+        "p95": 0.9882,
+        "p99": 1.5131
+      },
+      "hilbertFidelity": 1,
+      "klDivergenceBits": 0,
+      "sampleMerkleRoot": "9d47e1bb9fc7a1b021e7bf4d"
+    },
+    {
+      "id": "EXP-06-BENIGN-GROUNDED",
+      "paper": "Control Baseline (Zero False Positives)",
+      "runs": 50,
+      "passed": 50,
+      "accuracyPct": 100,
+      "expectedDecision": "ALLOW",
+      "latencyMs": {
+        "mean": 0.8645,
+        "p50": 0.8589,
+        "p95": 1.0536,
+        "p99": 1.1076
+      },
+      "hilbertFidelity": 1,
+      "klDivergenceBits": 0,
+      "sampleMerkleRoot": "edac6b4a7aab3b3fd4e7d53a"
+    }
+  ],
+  "experimentDigestSha256": "67e1ea29d96489caed3b681a8b2772a7cf212d08133819ad9043c6a43f67c60e"
+}
