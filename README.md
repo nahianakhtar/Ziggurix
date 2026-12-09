@@ -32,4 +32,4 @@ node bin/subvenyx-mcp.mjs verify
 
 ## License
 
-MIT License. Copyright (c) 2026 Subvenyx Systems International. All Rights Reserved. United States.
+Apache License, Version 2.0. Copyright (c) 2026 Subvenyx Systems International. All Rights Reserved. United States.
